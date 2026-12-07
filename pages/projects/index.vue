@@ -1,7 +1,7 @@
 <template>
 	<div>
 		<div class="w-full bg-primary lg:bg-transparent lg:container pt-12 pb-12 lg:mb-3 lg:pb-0 lg:pt-8">
-			<h1 class="text-white container lg:px-0 lg:text-primary font-semibold text-3xl pb-2 border-b-2 border-primary">Projects</h1>
+			<h1 class="text-white container lg:px-0 lg:text-primary font-semibold text-3xl pb-2 border-b-2 border-primary">Freelance Products</h1>
 		</div>
 		<div class="container">
 			<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 -mt-12 lg:mt-5 mb-5">
@@ -27,7 +27,7 @@
 					</div>
 				</nuxt-link>
 			</div>
-			<p class="leading-snug">Over the years I have developed some free-lancing projects as well as extra-curricular and personal projects. I choose to highlight some of them alongside other done during my position as a Junior Web Developer at Softway.</p>
+			<p class="leading-snug">As a freelancer, I built and launched products end-to-end, from scoping with clients to launch and maintenance. Alongside them are some of my personal and extra-curricular projects.</p>
 		</div>
 	</div>
 </template>

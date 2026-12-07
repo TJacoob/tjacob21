@@ -3,7 +3,7 @@
 		<nuxt-link :to="{ name: 'projects'}" class="block w-full bg-primary lg:bg-transparent lg:container pt-12 pb-16 lg:mb-6 lg:pb-0 group">
 			<div class="text-white container lg:px-0 lg:text-gray-500 text-md font-semibold pb-2 border-b border-white lg:border-gray-500 uppercase">
 				<fa-icon :icon="{prefix:'fas',iconName:'chevron-left'}" class="mr-2" />
-				<div class="inline-block group-hover:transform group-hover:translate-x-1 transition duration-200">All Projects</div>
+				<div class="inline-block group-hover:transform group-hover:translate-x-1 transition duration-200">Freelance Products</div>
 			</div>
 		</nuxt-link>
 		<article class="container">
@@ -85,7 +85,7 @@ export default {
 				{ hid:'twitter:description', name: 'twitter:description', content: this.project.description },
 				{ hid:'og:title', property: 'og:title', content: this.project.title + ' - tjacob.dev' },
 				{ hid:'twitter:title', property: 'twitter:title', content: this.project.title + ' - tjacob.dev' },
-				{ hid:'og:image', property: 'og:image', itemprop: "image", content: this.project.image_1!==undefined?'/images/'+this.project.image_1:'/thumb.jpg' },
+				{ hid:'og:image', property: 'og:image', itemprop: "image", content: this.project.image_1!==undefined?'/images/'+this.project.image_1:'/thumb.webp' },
 				{ hid:'og:type', property: 'og:type', content: "website" },
 				{ hid:'og:url', property: 'og:url', content: this.currentRoute },
 				{ hid:'twitter:site', name: 'twitter:site', content: this.currentRoute },

@@ -3,10 +3,10 @@ title: Frontend Engineer @ The Trip Boutique
 description: 'Frontend Engineer @ The Trip Boutique'
 position: Frontend Engineer
 company: The Trip Boutique
-website: https://www.thetripboutique.co/
+website: https://www.thetripboutique.ai/
 started: 2023
 ended: 2026
 logo: thetripboutique.png
 ---
 
-At The Trip Boutique, we are building an AI-based hyper-personalization platform for travel, with a mission to empower travel agents and agencies. In my position as Frontend Engineer, I led the development of multiple platforms, making architectural decisions alongside product decisions, designs and their implementation.  
+At The Trip Boutique, we built an AI-based hyper-personalization platform for travel, with a mission to empower travel agents and agencies. As the Frontend Team Lead, I created multiple platforms, making architectural decisions alongside product decisions, designs and leading the implementation.

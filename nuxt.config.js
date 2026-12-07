@@ -11,7 +11,7 @@ export default {
 
 	// Global page headers: https://go.nuxtjs.dev/config-head
 	head: {
-		title: 'tjacob.dev - Frontend Engineer',
+		title: 'tjacob.dev - Senior Frontend Engineer',
 		meta: [
 			{ charset: 'utf-8' },
 			{
@@ -21,17 +21,22 @@ export default {
 			{
 				hid: 'description',
 				name: 'description',
-				content: 'Tomás Jacob - Frontend Engineer Portfolium',
+				content: 'Tomás Jacob, a product-minded Senior Frontend Engineer with 7+ years building Vue.js and Nuxt products across hospitality, travel and management.',
 			},
 			{
 				hid: 'og:description',
 				property: 'og:description',
-				content: 'Tomás Jacob - Frontend Engineer Portfolium',
+				content: 'Tomás Jacob, a product-minded Senior Frontend Engineer with 7+ years building Vue.js and Nuxt products across hospitality, travel and management.',
+			},
+			{
+				hid: 'twitter:description',
+				name: 'twitter:description',
+				content: 'Tomás Jacob, a product-minded Senior Frontend Engineer with 7+ years building Vue.js and Nuxt products across hospitality, travel and management.',
 			},
 			{ hid:'msapplication', name: 'msapplication-TileColor', content: '#ffffff' },
 			{ hid:'them-color', name: 'theme-color', content: '#ffffff' },
-			{ hid: 'og:title', property: 'og:title', content: 'tjacob.dev - Frontend Engineer' },
-			{ hid: 'twitter:title', property: 'twitter:title', content: 'tjacob.dev - Frontend Engineer' },
+			{ hid: 'og:title', property: 'og:title', content: 'tjacob.dev - Senior Frontend Engineer' },
+			{ hid: 'twitter:title', property: 'twitter:title', content: 'tjacob.dev - Senior Frontend Engineer' },
 			{ hid: 'og:image', property: 'og:image', content: '/thumb.webp' },
 			{ hid: 'twitter:image', property: 'twitter:image', content: '/thumb.webp' },
 			{ hid: 'og:url', property: 'og:url', content: process.env.BASE_URL },
@@ -40,10 +45,10 @@ export default {
 		],
 		link: [
 			{ rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' },
-			{ rel: 'icon', type:'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
-			{ rel: 'icon', type:'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
+			{ rel: 'icon', type:'image/png', sizes: '96x96', href: '/favicon-96x96.png' },
+			{ rel: 'icon', type:'image/svg+xml', href: '/favicon.svg' },
+			{ rel: 'shortcut icon', href: '/favicon.ico' },
 			{ rel: 'manifest', href: '/site.webmanifest' },
-			{ rel: 'mask-icon', href: '/safari-pinned-tab.svg', color:"#5bbad5" },
 		],
 	},
 

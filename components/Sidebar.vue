@@ -7,7 +7,7 @@
 				</NuxtLink>
 			</div>
 			<span class="block sm:hidden md:block text-white text-3xl font-semibold leading-tight">Tomás Jacob</span>
-			<span class="block sm:hidden md:block text-white text-xl leading-tight pb-2">Frontend Engineer</span>
+			<span class="block sm:hidden md:block text-white text-xl leading-tight pb-2">Senior Frontend Engineer</span>
 			<nav class="my-4 py-4 sm:pt-0 sm:mt-0 md:pt-4 border-t sm:border-t-0 md:border-t border-b">
 				<NuxtLink
 					:to="{ name: 'aboutme' }"
@@ -25,7 +25,7 @@
 					:to="{ name: 'projects' }"
 					@click.native="toggleNavbar"
 					class="block text-lg md:text-xl py-2 text-white  hover:bg-primary-lighter transition duration-200 -mx-4 px-4 rounded-lg">
-					Projects
+					Freelance Products
 				</NuxtLink>
 				<NuxtLink
 					:to="{ name: 'skills' }"

@@ -14,13 +14,10 @@
 					</div>
 					<h2 class="text-2xl text-primary font-semibold mb-2">Main Skills</h2>
 					<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-2">
-						<div v-for="skill of skills" :key="skill.slug"
-							 class="flex flex-row bg-white text-primary border-primary h-24 px-5 py-3 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md">
-							<div class="mr-auto my-auto sm:mt-0 lg:mb-auto">
-								<span class="font-semibold text-5xl leading-tight">{{ skill.rating }}</span>
-								<span class="text-gray-500 group-hover:text-gray-300 text-md">/10</span>
-							</div>
-							<span class="ml-auto font-regular text-lg self-center mt-auto">{{ skill.title }}</span>
+						<div v-for="group of skills" :key="group.slug"
+							 class="flex flex-col bg-white text-primary border-primary px-5 py-3 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md">
+							<span class="font-semibold text-2xl leading-tight mb-1">{{ group.title }}</span>
+							<span class="text-gray-600 group-hover:text-gray-300 text-sm leading-snug">{{ group.items.join(' · ') }}</span>
 						</div>
 					</div>
 					<NuxtLink :to="{ name: 'skills'}" class="ml-auto group mb-6 lg:mb-0">
@@ -32,7 +29,7 @@
 				</div>
 				<div class="w-full lg:w-2/5 my-auto">
 					<div class="rounded-lg pt-5 pb-6 px-6 shadow-md bg-gradient-to-tr from-primary to-primary-lighter mb-6">
-						<h2 class="text-2xl text-white font-semibold mb-4">Latest Projects</h2>
+						<h2 class="text-2xl text-white font-semibold mb-4">Freelance Products</h2>
 						<div class="grid grid-cols-1 gap-4">
 							<nuxt-link v-for="project of projects" :to="{ name: 'projects-slug', params: { slug: project.slug }}" :key="project.slug"
 									   class="flex overflow-hidden bg-white rounded-lg shadow-md hover:shadow-lg relative h-24 bg-cover bg-center group transition duration-200 text-primary"
@@ -77,9 +74,9 @@ export default {
 			.limit(2)
 			.fetch()
 
-		const skills = await $content('skills', params.slug)
-			.sortBy('rating', 'desc')
-			.limit(3)
+		const skills = await $content('skills')
+			.where({ featured: true })
+			.sortBy('order', 'asc')
 			.fetch()
 
 		return { intro, projects, skills }

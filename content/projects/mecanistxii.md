@@ -4,7 +4,7 @@ description: "Stagist is an online platform for event management and participati
 image_1: mecanist_xii.webp
 techs: 'VueJS, Nuxt, Strapi, Tailwind'
 year: 2023
-level: 1
+level: 3
 ---
 
 For the 12th edition of MecanIST, a career fair for Mechanical Engineering students at Técnico Lisboa, I had the opportunity to develop a participation platform for the event.
