@@ -16,8 +16,8 @@
 					<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-2">
 						<div v-for="group of skills" :key="group.slug"
 							 class="bg-white text-primary px-5 py-4 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md">
-							<h3 class="font-semibold text-xl leading-tight mb-1">{{ group.title }}</h3>
-							<p class="text-gray-700 group-hover:text-white leading-snug">{{ group.items.join(', ') }}</p>
+							<h3 class="text-gray-500 group-hover:text-white text-sm mb-1">{{ group.title }}</h3>
+							<p class="font-semibold text-lg leading-snug">{{ group.items.join(', ') }}</p>
 						</div>
 					</div>
 					<NuxtLink :to="{ name: 'skills'}" class="ml-auto group mb-6 lg:mb-0">

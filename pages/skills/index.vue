@@ -7,8 +7,8 @@
 			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6 -mt-12 lg:mt-8 mb-6">
 				<div v-for="group of groups" :key="group.slug"
 					 class="bg-white text-primary px-5 py-4 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md cursor-default">
-					<h2 class="font-semibold text-2xl leading-tight mb-2">{{ group.title }}</h2>
-					<p class="text-gray-700 group-hover:text-white text-lg leading-snug">{{ group.items.join(', ') }}</p>
+					<h2 class="text-gray-500 group-hover:text-white text-sm mb-1">{{ group.title }}</h2>
+					<p class="font-semibold text-xl leading-snug">{{ group.items.join(', ') }}</p>
 				</div>
 			</div>
 			<p class="leading-snug mb-4">My main skills revolve around frontend development: building products, and the component libraries and design systems behind them, with AI tools as a core part of how I develop. I complement this with backend, mobile and infrastructure experience from the products I built as a freelancer.</p>
