@@ -1,7 +1,6 @@
 ---
 title: 'Backend & Mobile'
-order: 4
-role: layer
+order: 5
 items:
   - Node.js
   - Strapi

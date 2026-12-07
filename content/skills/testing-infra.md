@@ -1,7 +1,6 @@
 ---
 title: 'Testing & Infra'
-order: 5
-role: layer
+order: 6
 items:
   - Vitest
   - Playwright

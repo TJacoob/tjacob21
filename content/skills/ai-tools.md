@@ -1,7 +1,6 @@
 ---
 title: AI Tools
-order: 6
-role: across
+order: 4
 featured: true
 items:
   - Claude (Claude Code and Claude Design)

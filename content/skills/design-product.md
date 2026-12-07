@@ -1,7 +1,6 @@
 ---
 title: 'Design & Product'
-order: 1
-role: layer
+order: 3
 items:
   - Figma
   - Mixpanel

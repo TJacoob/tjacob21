@@ -13,7 +13,13 @@
 						</div>
 					</div>
 					<h2 class="text-2xl text-primary font-semibold mb-2">Main Skills</h2>
-					<SkillStack :groups="skills" compact class="mb-2" />
+					<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-2">
+						<div v-for="group of skills" :key="group.slug"
+							 class="bg-white text-primary px-5 py-4 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md">
+							<h3 class="font-semibold text-xl leading-tight mb-1">{{ group.title }}</h3>
+							<p class="text-gray-700 group-hover:text-white leading-snug">{{ group.items.join(', ') }}</p>
+						</div>
+					</div>
 					<NuxtLink :to="{ name: 'skills'}" class="ml-auto group mb-6 lg:mb-0">
 						<div class="text-primary text-sm uppercase font-semibold">
 							<div class="inline-block group-hover:transform group-hover:-translate-x-1 transition duration-200">See All</div>
@@ -70,6 +76,7 @@ export default {
 
 		const skills = await $content('skills')
 			.where({ featured: true })
+			.sortBy('order', 'asc')
 			.fetch()
 
 		return { intro, projects, skills }

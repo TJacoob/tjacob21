@@ -1,7 +1,6 @@
 ---
 title: Architecture
-order: 3
-role: layer
+order: 2
 featured: true
 items:
   - Design systems
