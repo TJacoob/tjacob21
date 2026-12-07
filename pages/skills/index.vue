@@ -6,11 +6,11 @@
 		<div class="container">
 			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6 -mt-12 lg:mt-8 mb-6">
 				<div v-for="group of groups" :key="group.slug"
-					 class="bg-white text-primary px-5 py-4 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md cursor-default">
-					<h2 class="text-gray-500 group-hover:text-white text-sm mb-3">{{ group.title }}</h2>
+					 class="bg-white text-primary px-5 py-4 rounded-lg shadow-md">
+					<h2 class="text-gray-500 text-sm mb-3">{{ group.title }}</h2>
 					<ul class="flex flex-wrap gap-2">
 						<li v-for="item in group.items" :key="item"
-							class="rounded-md px-3 py-1 bg-primary bg-opacity-10 group-hover:bg-white group-hover:bg-opacity-25 transition duration-200 font-semibold">{{ item }}</li>
+							class="rounded-md px-3 py-1 bg-primary bg-opacity-10 font-semibold">{{ item }}</li>
 					</ul>
 				</div>
 			</div>
