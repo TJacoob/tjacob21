@@ -15,11 +15,11 @@
 					<h2 class="text-2xl text-primary font-semibold mb-2">Main Skills</h2>
 					<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-2">
 						<div v-for="group of skills" :key="group.slug"
-							 class="bg-white text-primary px-5 py-4 rounded-lg bg-gradient-to-bl group hover:from-primary hover:to-primary-lighter hover:text-white transition duration-200 shadow-md">
-							<h3 class="text-gray-500 group-hover:text-white text-sm mb-2">{{ group.title }}</h3>
+							 class="bg-white text-primary px-5 py-4 rounded-lg shadow-md">
+							<h3 class="text-gray-500 text-sm mb-2">{{ group.title }}</h3>
 							<ul class="flex flex-wrap gap-2">
 								<li v-for="item in group.items" :key="item"
-									class="rounded-md px-2 py-1 bg-primary bg-opacity-10 group-hover:bg-white group-hover:bg-opacity-25 transition duration-200 font-semibold text-sm leading-tight">{{ item }}</li>
+									class="rounded-md px-2 py-1 bg-primary bg-opacity-10 font-semibold text-sm leading-tight">{{ item }}</li>
 							</ul>
 						</div>
 					</div>
