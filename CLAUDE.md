@@ -35,7 +35,7 @@ Each folder in `content/` is a collection, and a page reads it in `asyncData` wi
 | `generic/intro.md`, `generic/aboutme.md` | `pages/index.vue`, `pages/aboutme.vue` | body only | — |
 | `work/` | `pages/work/index.vue` | `position`, `company`, `website`, `started`, `ended`, `logo` + body | `started` desc |
 | `projects/` | `pages/projects/index.vue`, `pages/projects/_slug.vue`, `pages/index.vue` (latest 2) | `title`, `description`, `image_1`…`image_4`, `techs` (comma-separated string, split in the page), `year`, `level`, optional `website`/`github` + body | list: `level` asc; home: `year` desc then `level` |
-| `skills/` (one file per group) | `pages/skills/index.vue`, `pages/index.vue` (`featured` groups) | `title`, `order`, `items` (YAML list), optional `featured: true` | `order` asc |
+| `skills/` (one file per group) | `components/SkillStack.vue`, via `pages/skills/index.vue` and `pages/index.vue` (`featured` groups, compact) | `title`, `order`, `role` (`layer`: a row of the stack, top to bottom by `order`; `across`: the column beside every layer; `aside`: a separate block below), `items` (YAML list), optional `featured: true` | `order` asc within layers |
 | `education/` | `pages/education/index.vue` | `degree`, `university`, `cover`, `startYear`, `endYear` | `endYear` desc |
 
 `pages/blog/` queries an `articles` collection that doesn't exist. It's an unstyled stub that the sidebar doesn't link to. `pages/work/package.json` is a stray `npm init` file. Nuxt ignores it, so it isn't a sub-package.

@@ -1,6 +1,7 @@
 ---
 title: Frontend
-order: 1
+order: 2
+role: layer
 featured: true
 items:
   - Vue.js

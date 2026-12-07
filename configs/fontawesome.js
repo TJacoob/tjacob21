@@ -16,7 +16,6 @@ module.exports = {
 			'faFacebookSquare',
 			'faInstagram',
 			'faWhatsapp',
-			'faTwitter',
 			'faLinkedinIn',
 			'faGithub',
 		],
